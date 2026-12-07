@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-07",
+ "found": 1,
+ "new_candidates": 0,
+ "sources": {
+  "openalex": {
+   "error": "OpenAlex rate limit"
+  },
+  "pubmed": 1
+ },
+ "citations_refreshed": 60,
+ "seconds": 291
+}
