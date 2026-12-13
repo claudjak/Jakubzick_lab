@@ -242,7 +242,7 @@
   "openalex_id": "https://openalex.org/W7140115524",
   "abstract": "Macrophages are among the most abundant immune cells in solid tumors, yet how macrophage lineage and spatial organization shape antitumor immunity remains unclear. Here we uncovered a division of labor between tissue-resident CD206hi and CD206lo interstitial macrophage (IM) subsets and Ly6c2+Fn1+Vcan+ recruited macrophages (recMacs) in lung cancer. Using single-cell and spatial transcriptomics, we identified chemokine-expressing IM subsets with opposing functions. Cxcl13+CD206hi IMs, Cxcl9+CD206hi IMs and Cxcl10+CD206hi IMs positioned along bronchovascular regions drove tertiary lymphoid structure formation, lymphocyte recruitment and tumor control, whereas Ccl2+ IMs, localized within tumor regions, recruited protumorigenic Ly6c2+Fn1+Vcan+ recMacs. In addition, Ly6C+CD11b+ monocyte-derived dendritic cells (moDCs) functioned as immunosuppressive antigen-presenting cells in tumor-draining lymph nodes. During neoantigen vaccination, CCR5 blockade with maraviroc selectively inhibited antigen-bearing moDC migration, enhancing dendritic cell-mediated antitumor immunity. These findings showed how macrophage lineage and spatial compartmentalization govern tumor immunity and identified strategies to preserve protective IM functions, while disrupting macrophage-driven immunosuppression.",
   "abstract_source": "pubmed",
-  "cited_by_count": 21,
+  "cited_by_count": 22,
   "oa_url": "https://doi.org/10.1038/s41590-026-02445-2",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/41872505/",
   "keywords": [
@@ -320,7 +320,7 @@
   "source": "pubmed",
   "note": "An author correction was published in Nat Immunol 27(6):1306 (2026), doi:10.1038/s41590-026-02525-3.",
   "preprint_doi": "10.21203/rs.3.rs-6977440/v1",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "li2026alveolar",
@@ -845,7 +845,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "ontiveros2025antipdl",
@@ -1115,7 +1115,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "mara2024natural",
@@ -1259,7 +1259,7 @@
   "openalex_id": "https://openalex.org/W4396583562",
   "abstract": "Lung-resident macrophages, which include alveolar macrophages and interstitial macrophages (IMs), exhibit a high degree of diversity, generally attributed to different activation states, and often complicated by the influx of monocytes into the pool of tissue-resident macrophages. To gain a deeper insight into the functional diversity of IMs, here we perform comprehensive transcriptional profiling of resident IMs and reveal ten distinct chemokine-expressing IM subsets at steady state and during inflammation. Similar IM subsets that exhibited coordinated chemokine signatures and differentially expressed genes were observed across various tissues and species, indicating conserved specialized functional roles. Other macrophage types shared specific IM chemokine profiles, while also presenting their own unique chemokine signatures. Depletion of CD206hi IMs in Pf4creR26EYFP+DTR and Pf4creR26EYFPCx3cr1DTR mice led to diminished inflammatory cell recruitment, reduced tertiary lymphoid structure formation and fewer germinal center B cells in models of allergen- and infection-driven inflammation. These observations highlight the specialized roles of IMs, defined by their coordinated chemokine production, in regulating immune cell influx and organizing tertiary lymphoid tissue architecture.",
   "abstract_source": "pubmed",
-  "cited_by_count": 102,
+  "cited_by_count": 101,
   "oa_url": "https://biblio.ugent.be/publication/01JJ9XH7CX6D4AVS2PEB0GC6HW/file/01JJ9XVEK7K05E8G6W16CFDDT4.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/38698086/",
   "keywords": [
@@ -1327,7 +1327,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "gainullina2023network",
@@ -1515,7 +1515,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "rawat2023producing",
@@ -1718,7 +1718,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "rawat2023channeling",
@@ -1909,7 +1909,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "rawat2023immunogenicity",
@@ -2221,7 +2221,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "rawat2022natural",
@@ -2416,7 +2416,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "li2021targeting",
@@ -2501,7 +2501,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "rawat2021redefining",
@@ -2794,7 +2794,7 @@
   },
   "date_added": "2026-09-09",
   "source": "old site",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "hume2020localization",
@@ -2907,7 +2907,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "leach2020transcriptome",
@@ -2950,7 +2950,7 @@
   "openalex_id": "https://openalex.org/W3097721739",
   "abstract": "The mononuclear phagocyte (MP) system consists of macrophages, monocytes, and dendritic cells (DCs). MP subtypes play distinct functional roles in steady-state and inflammatory conditions. Although murine MPs are well characterized, their pulmonary and lymph node (LN) human homologs remain poorly understood. To address this gap, we have created a gene expression compendium across 24 distinct human and murine lung and LN MPs, along with human blood and murine spleen MPs, to serve as validation datasets. In-depth RNA sequencing identifies corresponding human-mouse MP subtypes and determines marker genes shared and divergent across species. Unexpectedly, only 13%-23% of the top 1,000 marker genes (i.e., genes not shared across species-specific MP subtypes) overlap in corresponding human-mouse MP counterparts. Lastly, CD88 in both species helps distinguish monocytes/macrophages from DCs. Our cross-species expression compendium serves as a resource for future translational studies to investigate beforehand whether pursuing specific MP subtypes or genes will prove fruitful.",
   "abstract_source": "pubmed",
-  "cited_by_count": 79,
+  "cited_by_count": 78,
   "oa_url": "https://doi.org/10.1016/j.celrep.2020.108337",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/33147458/",
   "keywords": [
@@ -3027,7 +3027,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "ginhoux2020editorial",
@@ -3131,7 +3131,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "mcgettigan2019dietary",
@@ -3475,7 +3475,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "gibbings2018consistent",
@@ -3579,7 +3579,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "gibbings2018isolation",
@@ -3684,7 +3684,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "mccubbrey2018deletion",
@@ -3921,7 +3921,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "jakubzick2017monocyte",
@@ -4007,7 +4007,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "gibbings2017three",
@@ -4054,7 +4054,7 @@
   "openalex_id": "https://openalex.org/W2593148326",
   "abstract": "The current paradigm in macrophage biology is that some tissues mainly contain macrophages from embryonic origin, such as microglia in the brain, whereas other tissues contain postnatal-derived macrophages, such as the gut. However, in the lung and in other organs, such as the skin, there are both embryonic and postnatal-derived macrophages. In this study, we demonstrate in the steady-state lung that the mononuclear phagocyte system is comprised of three newly identified interstitial macrophages (IMs), alveolar macrophages, dendritic cells, and few extravascular monocytes. We focused on similarities and differences between the three IM subtypes, specifically, their phenotype, location, transcriptional signature, phagocytic capacity, turnover, and lack of survival dependency on fractalkine receptor, CX3CR1. Pulmonary IMs were located in the bronchial interstitium but not the alveolar interstitium. At the transcriptional level, all three IMs displayed a macrophage signature and phenotype. All IMs expressed MER proto-oncogene, tyrosine kinase, CD64, CD11b, and CX3CR1, and were further distinguished by differences in cell surface protein expression of CD206, Lyve-1, CD11c, CCR2, and MHC class II, along with the absence of Ly6C, Ly6G, and Siglec F. Most intriguingly, in addition to the lung, similar phenotypic populations of IMs were observed in other nonlymphoid organs, perhaps highlighting conserved functions throughout the body. These findings promote future research to track four distinct pulmonary macrophages and decipher the division of labor that exists between them.",
   "abstract_source": "pubmed",
-  "cited_by_count": 518,
+  "cited_by_count": 517,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/28257233/",
   "keywords": [
@@ -4128,7 +4128,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "mould2017origin",
@@ -4595,7 +4595,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "larson2016monocyte",
@@ -4638,7 +4638,7 @@
   "openalex_id": "https://openalex.org/W2324691392",
   "abstract": "Recently it was shown that circulating Ly6C(+) monocytes traffic from tissue to the draining lymph nodes (LNs) with minimal alteration in their overall phenotype. Furthermore, in the steady state, Ly6C(+) monocytes are as abundant as classical dendritic cells (DCs) within the draining LNs, and even more abundant during inflammation. However, little is known about the functional roles of constitutively trafficking Ly6C(+) monocytes. In this study we investigated whether Ly6C(+) monocytes can efferocytose (acquire dying cells) and cross-present cell-associated antigen, a functional property particularly attributed to Batf3(+) DCs. We demonstrated that Ly6C(+) monocytes intrinsically efferocytose and cross-present cell-associated antigen to CD8(+) T cells. In addition, efferocytosis was enhanced upon direct activation of the Ly6C(+) monocytes through its corresponding TLRs, TLR4 and TLR7. However, only ligation of TLR7, and not TLR4, enhanced cross-presentation by Ly6C(+) monocytes. Overall, this study outlines two functional roles, among others, that Ly6C(+) monocytes have during an adaptive immune response.",
   "abstract_source": "pubmed",
-  "cited_by_count": 92,
+  "cited_by_count": 93,
   "oa_url": "https://www.nature.com/articles/cdd201624.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/26990659/",
   "keywords": [
@@ -4706,7 +4706,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "jakubzick2016alveolar",
@@ -4789,7 +4789,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "frasch2016signaling",
@@ -4906,7 +4906,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "janssen2016myeloid",
@@ -5001,7 +5001,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "fernandezboyanapalli2015pioglitazone",
@@ -5123,7 +5123,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "redente2015innate",
@@ -5320,7 +5320,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "atif2015cutting",
@@ -5367,7 +5367,7 @@
   "openalex_id": "https://openalex.org/W1528410089",
   "abstract": "In transplantation, a major obstacle for graft acceptance in MHC-matched individuals is the mismatch of minor histocompatibility Ags. Minor histocompatibility Ags are peptides derived from polymorphic proteins that can be presented by APCs on MHC molecules. The APC subtype uniquely responsible for the rejection of minor Ag-mismatched grafts has not yet been identified. In this study, we examined graft rejection in three mouse models: 1) mismatch of male-specific minor Ags, 2) mismatch of minor Ags distinct from male-specific minor Ags, and 3) skin transplant. This study demonstrates that in the absence of pathogen-associated molecular patterns, Batf3-dependent dendritic cells elicit the rejection of cells and grafts expressing mismatched minor Ags. The implication of our findings in clinical transplantation may be significant, as minor Ag reactivity has been implicated in the pathogenesis of multiple allograft tissues.",
   "abstract_source": "pubmed",
-  "cited_by_count": 23,
+  "cited_by_count": 24,
   "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/4632856",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/26034174/",
   "keywords": [
@@ -5432,7 +5432,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "gibbings2015transcriptome",
@@ -5475,7 +5475,7 @@
   "openalex_id": "https://openalex.org/W1841831106",
   "abstract": "Alveolar macrophages (AMs) reside on the luminal surfaces of the airways and alveoli where they maintain host defense and promote alveolar homeostasis by ingesting inhaled particulates and regulating inflammatory responses. Recent studies have demonstrated that AMs populate the lungs during embryogenesis and self-renew throughout life with minimal replacement by circulating monocytes, except under extreme conditions of depletion or radiation injury. Here we demonstrate that on a global scale, environment appears to dictate AM development and function. Indeed, transcriptome analysis of embryonic host-derived and postnatal donor-derived AMs coexisting within the same mouse demonstrated >98% correlation and overall functional analyses were similar. However, we also identified several genes whose expression was dictated by origin rather than environment. The most differentially expressed gene not altered by environment was Marco, a gene recently demonstrated to have enhancer activity in embryonic-derived but not postnatal-derived tissue macrophages. Overall, we show that under homeostatic conditions, the environment largely dictates the programming and function of AMs, whereas the expression of a small number of genes remains linked to the origin of the cell.",
   "abstract_source": "pubmed",
-  "cited_by_count": 268,
+  "cited_by_count": 269,
   "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/4566811",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/26232173/",
   "keywords": [
@@ -5541,7 +5541,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "guilliams2014dendritic",
@@ -5584,7 +5584,7 @@
   "openalex_id": "https://openalex.org/W2036564362",
   "abstract": "The mononuclear phagocyte system (MPS) has historically been categorized into monocytes, dendritic cells and macrophages on the basis of functional and phenotypical characteristics. However, considering that these characteristics are often overlapping, the distinction between and classification of these cell types has been challenging. In this Opinion article, we propose a unified nomenclature for the MPS. We suggest that these cells can be classified primarily by their ontogeny and secondarily by their location, function and phenotype. We believe that this system permits a more robust classification during both steady-state and inflammatory conditions, with the benefit of spanning different tissues and across species.",
   "abstract_source": "pubmed",
-  "cited_by_count": 2143,
+  "cited_by_count": 2146,
   "oa_url": "https://www.nature.com/articles/nri3712.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/25033907/",
   "keywords": [
@@ -5647,7 +5647,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "desch2014dendritic",
@@ -5755,7 +5755,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "kedl2014general",
@@ -5888,7 +5888,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "huang2013antigenspecific",
@@ -5938,7 +5938,7 @@
   "abstract": "We re-examined the observation that γδ T cells, when transferred from mice tolerized to an inhaled conventional Ag, suppress the allergic IgE response to this Ag specifically. Using OVA and hen egg lysozyme in crisscross fashion, we confirmed the Ag-specific IgE-regulatory effect of the γδ T cells. Although only Vγ4(+) γδ T cells are regulators, the Ag specificity does not stem from specificity of their γδ TCRs. Instead, the Vγ4(+) γδ T cells failed to respond to either Ag, but rapidly acquired Ag-specific regulatory function in vivo following i.v. injection of non-T cells derived from the spleen of Ag-tolerized mice. This correlated with their in vivo Ag acquisition from i.v. injected Ag-loaded splenic non-T cells, and in vivo transfer of membrane label provided evidence for direct contact between the injected splenic non-T cells and the Vγ4(+) γδ T cells. Together, our data suggest that Ag itself, when acquired by γδ T cells, directs the specificity of their IgE suppression.",
   "abstract_source": "pubmed",
   "cited_by_count": 26,
-  "oa_url": null,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3552125/pdf/nihms429407.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/23275606/",
   "keywords": [
    "Administration, Inhalation",
@@ -6002,7 +6002,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "desch2013pulmonary",
@@ -6033,7 +6033,7 @@
   "openalex_id": "https://openalex.org/W1979844768",
   "abstract": "Pulmonary dendritic cells (DCs) constantly sample the tissue and traffic inhaled antigens to the lung-draining lymph node where they normally orchestrate an appropriate immune response. The dynamic ability of these professional antigen-presenting cells to promote tolerance or immunity has been intensively studied by several groups, including ours. Distinct DC subsets in both lymphoid and non-lymphoid tissues have been described based on their surface molecule expression and location. Current efforts to unravel DC development and function are providing insight into the various roles each subset offers the immune system. Elucidating DC functions, particularly in the lung, may then allow use of the inherent ability of these cells for enhanced vaccine strategies and therapeutics for pulmonary infections and diseases.",
   "abstract_source": "pubmed",
-  "cited_by_count": 54,
+  "cited_by_count": 55,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/22968708/",
   "keywords": [
@@ -6090,7 +6090,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "jojic2013identification",
@@ -6296,7 +6296,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "mingueneau2013transcriptional",
@@ -6574,7 +6574,7 @@
   "openalex_id": "https://openalex.org/W2085695854",
   "abstract": "It is thought that monocytes rapidly differentiate to macrophages or dendritic cells (DCs) upon leaving blood. Here we have shown that Ly-6C⁺ monocytes constitutively trafficked into skin, lung, and lymph nodes (LNs). Entry was unaffected in gnotobiotic mice. Monocytes in resting lung and LN had similar gene expression profiles to blood monocytes but elevated transcripts of a limited number of genes including cyclo-oxygenase-2 (COX-2) and major histocompatibility complex class II (MHCII), induced by monocyte interaction with endothelium. Parabiosis, bromodoxyuridine (BrdU) pulse-chase analysis, and intranasal instillation of tracers indicated that instead of contributing to resident macrophages in the lung, recruited endogenous monocytes acquired antigen for carriage to draining LNs, a function redundant with DCs though differentiation to DCs did not occur. Thus, monocytes can enter steady-state nonlymphoid organs and recirculate to LNs without differentiation to macrophages or DCs, revising a long-held view that monocytes become tissue-resident macrophages by default.",
   "abstract_source": "pubmed",
-  "cited_by_count": 964,
+  "cited_by_count": 968,
   "oa_url": "http://www.cell.com/article/S107476131300335X/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/24012416/",
   "keywords": [
@@ -6642,7 +6642,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "gautier2012systemic",
@@ -6691,7 +6691,7 @@
   "openalex_id": "https://openalex.org/W2163759464",
   "abstract": "Although peroxisome proliferator-activated receptor γ (PPARγ) has anti-inflammatory actions in macrophages, which macrophage populations express PPARγ in vivo and how it regulates tissue homeostasis in the steady state and during inflammation remains unclear. We now show that lung and spleen macrophages selectively expressed PPARγ among resting tissue macrophages. In addition, Ly-6C(hi) monocytes recruited to an inflammatory site induced PPARγ as they differentiated to macrophages. When PPARγ was absent in Ly-6C(hi)-derived inflammatory macrophages, initiation of the inflammatory response was unaffected, but full resolution of inflammation failed, leading to chronic leukocyte recruitment. Conversely, PPARγ activation favored resolution of inflammation in a macrophage PPARγ-dependent manner. In the steady state, PPARγ deficiency in red pulp macrophages did not induce overt inflammation in the spleen. By contrast, PPARγ deletion in lung macrophages induced mild pulmonary inflammation at the steady state and surprisingly precipitated mortality upon infection with Streptococcus pneumoniae. This accelerated mortality was associated with impaired bacterial clearance and inability to sustain macrophages locally. Overall, we uncovered critical roles for macrophage PPARγ in promoting resolution of inflammation and maintaining functionality in lung macrophages where it plays a pivotal role in supporting pulmonary host defense. In addition, this work identifies specific macrophage populations as potential targets for the anti-inflammatory actions of PPARγ agonists.",
   "abstract_source": "pubmed",
-  "cited_by_count": 194,
+  "cited_by_count": 195,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/22855714/",
   "keywords": [
@@ -6760,7 +6760,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "gautier2012geneexpression",
@@ -6821,7 +6821,7 @@
   "openalex_id": "https://openalex.org/W2136188258",
   "abstract": "We assessed gene expression in tissue macrophages from various mouse organs. The diversity in gene expression among different populations of macrophages was considerable. Only a few hundred mRNA transcripts were selectively expressed by macrophages rather than dendritic cells, and many of these were not present in all macrophages. Nonetheless, well-characterized surface markers, including MerTK and FcγR1 (CD64), along with a cluster of previously unidentified transcripts, were distinctly and universally associated with mature tissue macrophages. TCEF3, C/EBP-α, Bach1 and CREG-1 were among the transcriptional regulators predicted to regulate these core macrophage-associated genes. The mRNA encoding other transcription factors, such as Gata6, was associated with single macrophage populations. We further identified how these transcripts and the proteins they encode facilitated distinguishing macrophages from dendritic cells.",
   "abstract_source": "pubmed",
-  "cited_by_count": 2208,
+  "cited_by_count": 2212,
   "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/3558276",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/23023392/",
   "keywords": [
@@ -6891,7 +6891,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "desch2011pulmonary",
@@ -7005,7 +7005,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "janssen2011determines",
@@ -7044,7 +7044,7 @@
   "openalex_id": "https://openalex.org/W2041189421",
   "abstract": "During acute lung injury (ALI) the macrophage pool expands markedly as inflammatory monocytes migrate from the circulation to the airspaces. As inflammation resolves, macrophage numbers return to preinjury levels and normal tissue structure and function are restored. To determine the fate of resident and recruited macrophages during the resolution of ALI in mice and to elucidate the mechanisms responsible for macrophage removal. ALI was induced in mice using influenza A (H1N1; PR8) infection and LPS instillation. Dye labeling techniques, bone marrow transplantation, and surface immunophenotyping were used to distinguish resident and recruited macrophages during inflammation and to study the role of Fas in determining macrophage fate during resolving ALI. During acute and resolving lung injury from influenza A and LPS, a high proportion of the original resident alveolar macrophages persisted. In contrast, recruited macrophages exhibited robust accumulation in early inflammation, followed by a progressive decline in their number. This decline was mediated by apoptosis with local phagocytic clearance. Recruited macrophages expressed high levels of the death receptor Fas and were rapidly depleted from the airspaces by Fas-activating antibodies. In contrast, macrophage depletion was inhibited in mice treated with Fas-blocking antibodies and in chimeras with Fas-deficient bone marrow. Caspase-8 inhibition prevented macrophage apoptosis and delayed the resolution of ALI. These findings indicate that Fas-induced apoptosis of recruited macrophages is essential for complete resolution of ALI.",
   "abstract_source": "pubmed",
-  "cited_by_count": 391,
+  "cited_by_count": 390,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/21471090/",
   "keywords": [
@@ -7114,7 +7114,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "jakubzick2010methods",
@@ -7201,7 +7201,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "zhang2009regulatory",
@@ -7372,7 +7372,7 @@
   "openalex_id": "https://openalex.org/W2035213168",
   "abstract": "CX(3)CR1(+) and CD103(+) dendritic cells (DCs) in intestinal lamina propria play a key role in mucosal immunity. However, the origin and the developmental pathways that regulate their differentiation in the lamina propria remain unclear. We showed that monocytes gave rise exclusively to CD103(-)CX(3)CR1(+) lamina propria DCs under the control of macrophage-colony-stimulating factor receptor (M-CSFR) and Fms-like thyrosine kinase 3 (Flt3) ligands. In contrast, common DC progenitors (CDP) and pre-DCs, which give rise to lymphoid organ DCs but not to monocytes, differentiated exclusively into CD103(+)CX(3)CR1(-) lamina propria DCs under the control of Flt3 and granulocyte-macrophage-colony-stimulating factor receptor (GM-CSFR) ligands. CD103(+)CX(3)CR1(-) DCs but not CD103(-)CX(3)CR1(+) DCs in the lamina propria constitutively expressed CCR7 and were the first DCs to transport pathogenic Salmonella from the intestinal tract to the mesenteric lymph nodes. Altogether, these results underline the diverse origin of the lamina propria DC network and identify mucosal DCs that arise from pre-DCs as key sentinels of the gut immune system.",
   "abstract_source": "pubmed",
-  "cited_by_count": 996,
+  "cited_by_count": 1001,
   "oa_url": "http://www.cell.com/article/S1074761309003689/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/19733489/",
   "keywords": [
@@ -7443,7 +7443,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "gautier2009regulation",
@@ -7538,7 +7538,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "randolph2008antigen",
@@ -7737,7 +7737,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "jakubzick2008optimization",
@@ -7839,7 +7839,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "jakubzick2008lymphmigrating",
@@ -7943,7 +7943,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "tacke2007monocyte",
@@ -8394,7 +8394,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "tacke2006immature",
@@ -8596,7 +8596,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "jakubzick2004therapeutic",
@@ -8629,7 +8629,7 @@
   "openalex_id": "https://openalex.org/W2060838925",
   "abstract": "Severe forms of idiopathic interstitial pneumonia (IIP), such as usual interstitial pneumonia (UIP), can be impervious to modern steroid and immunosuppressive treatment regimens, thereby emphasizing the need for novel effective therapies. Understanding the cytokine networks that may affect immune and structural cell activation and, hence, the progression of these fatal fibrotic diseases, has been a focus in our research. In this regard, we have examined the role of interleukin (IL)-4 and IL-13 and their respective receptor subunits in this process. Examination of clinical surgical lung biopsies (SLBs) showed that IIP is characterized by the abnormal, heightened expression of the receptor subunits that bind IL-4 and IL-13. Specifically, IL-4Ralpha and IL-13Ralpha2 (the high-affinity IL-13 receptor subunit) was present in greater abundance in SLBs and fibroblasts from IIP patients compared with normal patients, who exhibited no evidence of pulmonary fibrosis. These clinical findings prompted us to investigate whether the targeting of pulmonary cell types that were highly responsive to IL-4 and IL-13 was a viable therapeutic option in IIP. Using a chimeric protein comprised of human IL-13 and a truncated version of an exotoxin from Pseudomonas (abbreviated IL13-PE), we observed that IL13-PE selectively targeted human pulmonary fibroblasts grown from IIP SLBs, whereas it had a minimal effect on fibroblasts grown from biopsies from normal patients. In murine models characterized by abnormal airway or interstitial fibrotic responses, the intranasal administration of IL13-PE significantly attenuated the fibrotic response through the targeting of IL-4Ralpha- and IL-13Ralpha2-expressing pulmonary cells, including monocytes, macrophages, and pulmonary fibroblasts. Together, these data demonstrate that IL-4 and IL-13 are required for the initiation and maintenance of pulmonary fibrosis, and highlight the importance of further investigation of anti-fibrotic therapeutics that prevent the action of both cytokines during clinical pulmonary fibrosis.",
   "abstract_source": "pubmed",
-  "cited_by_count": 121,
+  "cited_by_count": 122,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/15531774/",
   "keywords": [
@@ -8691,7 +8691,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "kolodsick2004protection",
@@ -8734,7 +8734,7 @@
   "openalex_id": "https://openalex.org/W1506254543",
   "abstract": "Intratracheal injection of FITC results in acute lung injury and progresses to fibrosis by day 21 postchallenge. In response to FITC, BALB/c mice produce IL-4 and IL-13 in the lung. To investigate whether IL-4 and/or IL-13 were important profibrotic mediators in this model, we examined the fibrotic response to FITC in mice that were genetically deficient in IL-4 (IL-4(-/-)), IL-13 (IL-13(-/-)), or IL-4 and IL-13 combined (IL-4/13(-/-)). Baseline levels of collagen were similar in all mice. In response to FITC, both BALB/c and IL-4(-/-) mice developed fibrosis, whereas the IL-13(-/-) and IL-4/13(-/-) mice were significantly protected, as measured by total lung collagen levels and histology. Total leukocyte recruitment to the lung was similar in all four strains of mice when measured on days 7, 14, and 21 post-FITC. BALB/c mice showed prominent eosinophilia on day 7 that was absent in IL-4(-/-), IL-13(-/-), and IL-4/13(-/-) mice, suggesting that eosinophilia is not necessary for development of a fibrotic response. There were no significant differences in the percentages of any other leukocytes analyzed between the genotypes. Similarly, protection in IL-13(-/-) mice was not associated with alterations in cytokine or eicosanoid profiles. Interestingly, TGF-beta1 production was not reduced in IL-13(-/-) mice. Analyses of fibroblasts isolated from the four genotypes demonstrated that although there were similar numbers of fibroblasts present in cultures of lung minces, fibroblasts from IL-13-deficient strains have reduced basal and stimulated levels of collagen production. IL-13Ralpha1 expression increases on fibroblasts during fibrotic responses in vivo, and IL-13 increases collagen synthesis in fibroblasts. Thus, IL-13 mediates its profibrotic actions through direct effects on fibroblast production of extracellular matrix.",
   "abstract_source": "pubmed",
-  "cited_by_count": 202,
+  "cited_by_count": 201,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/15034018/",
   "keywords": [
@@ -8794,7 +8794,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "jakubzick2004augmented",
@@ -8913,7 +8913,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "jakubzick2004pulmonary",
@@ -9030,7 +9030,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "choi2004enhanced",
@@ -9142,7 +9142,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "jakubzick2004ligands",
@@ -9248,7 +9248,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "jakubzick2003impact",
@@ -9285,7 +9285,7 @@
   "openalex_id": "https://openalex.org/W2074681456",
   "abstract": "Interleukin-13 (IL-13) has emerged as a major cytokine mediator of fibroblast activation and pulmonary fibrosis. Normal (from noninflamed lung), Th1-type (induced by the pulmonary embolization of purified peptide derivative-coated beads in mice sensitized to purified peptide derivative), and Th2-type (induced by the pulmonary embolization of Schistosoma mansoni egg antigen-coated beads in mice sensitized with S. mansoni eggs) primary fibroblast cell lines all exhibited constitutive gene expression of two receptor chains that bind and signal IL-13-mediated cellular events: IL-4Ralpha and IL-13Ralpha1. However, all three fibroblast cell lines exhibited divergent synthetic and proliferative responses to the exogenous addition of either recombinant IL-13 or a chimeric protein comprised of IL-13 and a truncated version of Pseudomonas exotoxin (IL13-PE), which targets and kills IL-13 receptor overexpressing cells. The exogenous addition of IL-13 to Th1-type and Th2-type fibroblast cultures significantly increased the cellular expression of IL-13Ralpha2, which may function as an IL-13 decoy receptor. After a 24-hour exposure to IL-13, the total collagen generation and cellular proliferation by Th2-type fibroblasts were significantly higher than that observed in similar numbers of normal and Th1-type fibroblasts. In addition IL13-PE, which binds with highest affinity to IL-13Ralpha2, exhibited down-regulatory effects on proliferation and matrix generation expression by Th1- and Th2-type, but not normal, fibroblasts. Thus, these data demonstrate that fibroblasts derived from murine pulmonary granulomas exhibit divergent expression of functional IL-13 receptor and this expression dictates the responsiveness and susceptibility to recombinant IL-13 and IL-13 immunotoxin, respectively.",
   "abstract_source": "pubmed",
-  "cited_by_count": 51,
+  "cited_by_count": 52,
   "oa_url": "http://ajp.amjpathol.org/article/S0002944010642800/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/12707030/",
   "keywords": [
@@ -9352,7 +9352,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "jakubzick2003therapeutic",
@@ -9391,7 +9391,7 @@
   "openalex_id": "https://openalex.org/W2152609353",
   "abstract": "Severe forms of idiopathic interstitial pneumonia (IIP), such as usual interstitial pneumonia, can be impervious to modern steroid and immunosuppressive treatment regimens, thereby emphasizing the need for novel effective therapies. Consequently, research attention has been directed toward understanding the cytokine networks that may affect fibroblast activation and, hence, the progression of certain IIPs. This led us to investigate whether the specific targeting of resident lung cells responsive to IL-4 and IL-13 exerted a therapeutic effect in an experimental model of IIP, namely the bleomycin-induced model of pulmonary fibrosis. IL-4, IL-13, and their corresponding receptor subunits, IL-4Ralpha, IL-13Ralpha1, and IL-13Ralpha2, were maximally expressed at the mRNA and protein levels in whole lung samples on day 21 or 28 after an intratracheal bleomycin challenge. The intranasal administration of an IL-13 immunotoxin chimeric molecule (IL13-PE) from days 21-28, but not for 1-wk periods at earlier times, after bleomycin challenge had a significant therapeutic effect on histological and biochemical parameters of bleomycin-induced pulmonary fibrosis compared with the control group. The intranasal IL13-PE therapy significantly reduced the numbers of IL-4 and IL-13 receptor-positive mononuclear cells and macrophages and the levels of profibrotic cytokine and chemokine in the lungs of bleomycin-challenged mice on day 28. Thus, this study demonstrates that IL-4- and/or IL-13-binding cells are required for the maintenance of pulmonary fibrosis induced by bleomycin and highlights the importance of further investigation of antifibrotic therapeutics that target these cells during pulmonary fibrosis.",
   "abstract_source": "pubmed",
-  "cited_by_count": 165,
+  "cited_by_count": 166,
   "oa_url": "https://journals.aai.org/jimmunol/article-pdf/171/5/2684/1168356/2684.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/12928422/",
   "keywords": [
@@ -9453,7 +9453,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "blease2002deficient",
@@ -9563,7 +9563,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "jakubzick2002interleukin",
@@ -9665,7 +9665,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "blease2001therapeutic",
@@ -9764,7 +9764,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "blease2001fusion",
@@ -9863,7 +9863,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "smith1999carbonic",
