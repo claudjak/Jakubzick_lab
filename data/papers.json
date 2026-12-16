@@ -242,7 +242,7 @@
   "openalex_id": "https://openalex.org/W7140115524",
   "abstract": "Macrophages are among the most abundant immune cells in solid tumors, yet how macrophage lineage and spatial organization shape antitumor immunity remains unclear. Here we uncovered a division of labor between tissue-resident CD206hi and CD206lo interstitial macrophage (IM) subsets and Ly6c2+Fn1+Vcan+ recruited macrophages (recMacs) in lung cancer. Using single-cell and spatial transcriptomics, we identified chemokine-expressing IM subsets with opposing functions. Cxcl13+CD206hi IMs, Cxcl9+CD206hi IMs and Cxcl10+CD206hi IMs positioned along bronchovascular regions drove tertiary lymphoid structure formation, lymphocyte recruitment and tumor control, whereas Ccl2+ IMs, localized within tumor regions, recruited protumorigenic Ly6c2+Fn1+Vcan+ recMacs. In addition, Ly6C+CD11b+ monocyte-derived dendritic cells (moDCs) functioned as immunosuppressive antigen-presenting cells in tumor-draining lymph nodes. During neoantigen vaccination, CCR5 blockade with maraviroc selectively inhibited antigen-bearing moDC migration, enhancing dendritic cell-mediated antitumor immunity. These findings showed how macrophage lineage and spatial compartmentalization govern tumor immunity and identified strategies to preserve protective IM functions, while disrupting macrophage-driven immunosuppression.",
   "abstract_source": "pubmed",
-  "cited_by_count": 22,
+  "cited_by_count": 23,
   "oa_url": "https://doi.org/10.1038/s41590-026-02445-2",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/41872505/",
   "keywords": [
@@ -845,7 +845,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "ontiveros2025antipdl",
@@ -1327,7 +1327,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "gainullina2023network",
@@ -1718,7 +1718,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "rawat2023channeling",
@@ -1851,7 +1851,7 @@
   "openalex_id": "https://openalex.org/W4386216020",
   "abstract": "",
   "abstract_source": "openalex",
-  "cited_by_count": 22,
+  "cited_by_count": 23,
   "oa_url": "https://www.nature.com/articles/s41590-023-01602-1.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/37640788/",
   "keywords": [
@@ -1909,7 +1909,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "rawat2023immunogenicity",
@@ -2221,7 +2221,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "rawat2022natural",
@@ -2350,7 +2350,7 @@
   "openalex_id": "https://openalex.org/W4295745405",
   "abstract": "Tissue-resident alveolar and interstitial macrophages and recruited macrophages are critical players in innate immunity and maintenance of lung homeostasis. Until recently, assessing the differential functional contributions of tissue-resident versus recruited macrophages has been challenging because they share overlapping cell surface markers, making it difficult to separate them using conventional methods. This review describes how scRNA-seq and spatial transcriptomics can separate these subpopulations and help unravel the complexity of macrophage biology in homeostasis and disease. First, we provide a guide to identifying and distinguishing lung macrophages from other mononuclear phagocytes in humans and mice. Second, we outline emerging concepts related to the development and function of the various lung macrophages in the alveolar, perivascular, and interstitial niches. Finally, we describe how different tissue states profoundly alter their functions, including acute and chronic lung disease, cancer, and aging.",
   "abstract_source": "pubmed",
-  "cited_by_count": 707,
+  "cited_by_count": 709,
   "oa_url": "http://www.cell.com/article/S1074761322004034/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/36103853/",
   "keywords": [
@@ -2501,7 +2501,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "rawat2021redefining",
@@ -2794,7 +2794,7 @@
   },
   "date_added": "2026-09-09",
   "source": "old site",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "hume2020localization",
@@ -3027,7 +3027,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "ginhoux2020editorial",
@@ -3952,7 +3952,7 @@
   "openalex_id": "https://openalex.org/W2607819139",
   "abstract": "Monocytes develop in the bone marrow and represent the primary type of mononuclear phagocyte found in the blood. They were long thought of as a source for tissue macrophages, but recent studies indicate more complex roles for monocytes, both within the circulation and after their migration into tissues and lymphoid organs. In this Review, we discuss the newer concepts underlying the maturation of emigrating monocytes into different classes of tissue macrophages, as well as their potential functions, as monocyte-derived cells, in the tissues. In addition, we consider the emerging roles for monocytes in adaptive immunity as antigen-presenting cells.",
   "abstract_source": "pubmed",
-  "cited_by_count": 1025,
+  "cited_by_count": 1028,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/28436425/",
   "keywords": [
@@ -4007,7 +4007,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "gibbings2017three",
@@ -4054,7 +4054,7 @@
   "openalex_id": "https://openalex.org/W2593148326",
   "abstract": "The current paradigm in macrophage biology is that some tissues mainly contain macrophages from embryonic origin, such as microglia in the brain, whereas other tissues contain postnatal-derived macrophages, such as the gut. However, in the lung and in other organs, such as the skin, there are both embryonic and postnatal-derived macrophages. In this study, we demonstrate in the steady-state lung that the mononuclear phagocyte system is comprised of three newly identified interstitial macrophages (IMs), alveolar macrophages, dendritic cells, and few extravascular monocytes. We focused on similarities and differences between the three IM subtypes, specifically, their phenotype, location, transcriptional signature, phagocytic capacity, turnover, and lack of survival dependency on fractalkine receptor, CX3CR1. Pulmonary IMs were located in the bronchial interstitium but not the alveolar interstitium. At the transcriptional level, all three IMs displayed a macrophage signature and phenotype. All IMs expressed MER proto-oncogene, tyrosine kinase, CD64, CD11b, and CX3CR1, and were further distinguished by differences in cell surface protein expression of CD206, Lyve-1, CD11c, CCR2, and MHC class II, along with the absence of Ly6C, Ly6G, and Siglec F. Most intriguingly, in addition to the lung, similar phenotypic populations of IMs were observed in other nonlymphoid organs, perhaps highlighting conserved functions throughout the body. These findings promote future research to track four distinct pulmonary macrophages and decipher the division of labor that exists between them.",
   "abstract_source": "pubmed",
-  "cited_by_count": 519,
+  "cited_by_count": 520,
   "oa_url": null,
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/28257233/",
   "keywords": [
@@ -4706,7 +4706,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "jakubzick2016alveolar",
@@ -4789,7 +4789,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "frasch2016signaling",
@@ -5001,7 +5001,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "fernandezboyanapalli2015pioglitazone",
@@ -5253,7 +5253,7 @@
   "openalex_id": "https://openalex.org/W1923800096",
   "abstract": "Collecting lymphatic vessels (CLVs), surrounded by fat and endowed with contractile muscle and valves, transport lymph from tissues after it is absorbed into lymphatic capillaries. CLVs are not known to participate in immune responses. In this study, we observed that the inherent permeability of CLVs allowed broad distribution of lymph components within surrounding fat for uptake by adjacent macrophages and dendritic cells (DCs) that actively interacted with CLVs. Endocytosis of lymph-derived Ags by these cells supported recall T cell responses in the fat and also generated Ag-bearing DCs for emigration into adjacent lymph nodes (LNs). Enhanced recruitment of DCs to inflammation-reactive LNs significantly relied on adipose tissue DCs to maintain sufficient numbers of Ag-bearing DCs as the LN expanded. Thus, CLVs coordinate inflammation and immunity within adipose depots and foster the generation of an unexpected pool of APCs for Ag transport into the adjacent LN.",
   "abstract_source": "pubmed",
-  "cited_by_count": 129,
+  "cited_by_count": 130,
   "oa_url": "https://www.jimmunol.org/content/jimmunol/194/11/5200.full.pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/25917096/",
   "keywords": [
@@ -5320,7 +5320,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "atif2015cutting",
@@ -5888,7 +5888,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "huang2013antigenspecific",
@@ -6296,7 +6296,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "mingueneau2013transcriptional",
@@ -6574,7 +6574,7 @@
   "openalex_id": "https://openalex.org/W2085695854",
   "abstract": "It is thought that monocytes rapidly differentiate to macrophages or dendritic cells (DCs) upon leaving blood. Here we have shown that Ly-6C⁺ monocytes constitutively trafficked into skin, lung, and lymph nodes (LNs). Entry was unaffected in gnotobiotic mice. Monocytes in resting lung and LN had similar gene expression profiles to blood monocytes but elevated transcripts of a limited number of genes including cyclo-oxygenase-2 (COX-2) and major histocompatibility complex class II (MHCII), induced by monocyte interaction with endothelium. Parabiosis, bromodoxyuridine (BrdU) pulse-chase analysis, and intranasal instillation of tracers indicated that instead of contributing to resident macrophages in the lung, recruited endogenous monocytes acquired antigen for carriage to draining LNs, a function redundant with DCs though differentiation to DCs did not occur. Thus, monocytes can enter steady-state nonlymphoid organs and recirculate to LNs without differentiation to macrophages or DCs, revising a long-held view that monocytes become tissue-resident macrophages by default.",
   "abstract_source": "pubmed",
-  "cited_by_count": 969,
+  "cited_by_count": 970,
   "oa_url": "http://www.cell.com/article/S107476131300335X/pdf",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/24012416/",
   "keywords": [
@@ -6642,7 +6642,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "gautier2012systemic",
@@ -7114,7 +7114,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "jakubzick2010methods",
@@ -7201,7 +7201,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "zhang2009regulatory",
@@ -7474,7 +7474,7 @@
   "openalex_id": "https://openalex.org/W2123811618",
   "abstract": "Monocytes are central mediators in the advance of atherosclerotic plaque, making them a natural therapeutic target for reducing disease burden. Here, we highlight recent advances in our current understanding of monocyte heterogeneity and its relevance to regulation of monocyte accumulation and function within atherosclerotic plaques. Differences that distinguish monocyte subsets include differential expression of chemokine receptors, especially CCR2 and CX3CR1. Ablation of expression of these 2 receptors (or their ligands) in mice has an additive inhibition on monocyte recruitment to atherosclerotic plaques. Moreover, simultaneously interfering with 3 key pathways--CCR2, CX3CR1, and CCR5--essentially abolishes atherosclerosis in mice. Here, we discuss how these chemokine receptors act at multiple points on at least 1 monocyte subset, regulating their mobilization from bone marrow, survival, or recruitment to plaques. Finally, we discuss how this knowledge may be useful clinically, emphasizing that CX3CR1 may in particular be a viable target for therapeutic manipulation of monocyte-derived cell fate in cardiovascular disease.",
   "abstract_source": "pubmed",
-  "cited_by_count": 255,
+  "cited_by_count": 257,
   "oa_url": "https://www.ahajournals.org/doi/pdf/10.1161/ATVBAHA.108.180505",
   "landing_url": "https://pubmed.ncbi.nlm.nih.gov/19759373/",
   "keywords": [
@@ -7737,7 +7737,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "jakubzick2008optimization",
@@ -7839,7 +7839,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "jakubzick2008lymphmigrating",
@@ -7943,7 +7943,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "tacke2007monocyte",
@@ -8596,7 +8596,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "jakubzick2004therapeutic",
@@ -8691,7 +8691,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "kolodsick2004protection",
@@ -8794,7 +8794,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "jakubzick2004augmented",
@@ -8913,7 +8913,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "jakubzick2004pulmonary",
@@ -9030,7 +9030,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "choi2004enhanced",
@@ -9248,7 +9248,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "jakubzick2003impact",
@@ -9352,7 +9352,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "jakubzick2003therapeutic",
@@ -9453,7 +9453,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "blease2002deficient",
@@ -9665,7 +9665,7 @@
   },
   "date_added": "2026-09-09",
   "source": "pubmed",
-  "citations_refreshed": "2026-12-15"
+  "citations_refreshed": "2026-12-16"
  },
  {
   "id": "blease2001therapeutic",
